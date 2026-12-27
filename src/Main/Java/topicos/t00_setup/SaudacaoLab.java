@@ -1,4 +1,4 @@
-package Topicos.t00_setup;
+package topicos.t00_setup;
 
 public final class SaudacaoLab {
 

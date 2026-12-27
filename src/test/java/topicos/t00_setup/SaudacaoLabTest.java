@@ -1,6 +1,5 @@
 package topicos.t00_setup;
 
-import Topicos.t00_setup.SaudacaoLab;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
