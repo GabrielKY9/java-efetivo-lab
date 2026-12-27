@@ -1,4 +1,4 @@
-package test;
+package test.java;
 
 public class Test {
     static void main() {

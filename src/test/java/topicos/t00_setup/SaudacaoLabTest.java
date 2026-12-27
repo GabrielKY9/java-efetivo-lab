@@ -1,4 +1,4 @@
-package test;
+package topicos.t00_setup;
 
 import Topicos.t00_setup.SaudacaoLab;
 import org.junit.jupiter.api.Test;
