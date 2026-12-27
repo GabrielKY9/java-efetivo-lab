@@ -14,6 +14,6 @@ public class SaudacaoLabTest {
 
     @Test
     void deveRejeitarNomeVazio() {
-        assertThrows(IllegalAccessException.class, () -> SaudacaoLab.mensagem(" "));
+        assertThrows(IllegalArgumentException.class, () -> SaudacaoLab.mensagem(" "));
     }
 }
