@@ -1,4 +1,4 @@
-package topicos;
+package test;
 
 public class Test {
     static void main() {
